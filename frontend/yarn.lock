@@ -426,10 +426,10 @@
     magic-string "^0.30.3"
     picomatch "^4.0.2"
 
-"@rollup/plugin-html@2.0.0":
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/@rollup/plugin-html/-/plugin-html-2.0.0.tgz#828d6b22948dcb9e603e25cbcd39f1c5669730e1"
-  integrity sha512-6S0ezKfDRw5FvHk3xm1T/eXP9IlLf82zmV+z2V1/yQL5hXwIUL/Gl2RrNMMIe2rt85rk6+0smvSAtjfTLGylDQ==
+"@rollup/plugin-html@2.1.0":
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/@rollup/plugin-html/-/plugin-html-2.1.0.tgz#ed04757b288d082471cf284e5927bacb7588290b"
+  integrity sha512-QhFKjtlXU9vWK9B7IVvFxaImmtEsJEZk8OtCibtb6GsJ/d79niV11FZvh1c+GwCMqFESpVJV1KKTRiodfJxA+w==
 
 "@rollup/plugin-node-resolve@16.0.3":
   version "16.0.3"
