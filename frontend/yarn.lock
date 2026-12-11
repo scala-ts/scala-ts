@@ -2737,10 +2737,10 @@ svelte-check@4.7.9:
     picocolors "^1.0.0"
     sade "^1.7.4"
 
-svelte-preprocess@6.0.5:
-  version "6.0.5"
-  resolved "https://registry.yarnpkg.com/svelte-preprocess/-/svelte-preprocess-6.0.5.tgz#2b8eb20c4ec85aa6ea4c0b193765f4c511054685"
-  integrity sha512-sgwew5yV/2eMeQobIWgAxCNarKwiTUDIc3siAUbq3sp0G6ONtzk0W+wJihMdqjbYb3iGU3ubpGv0usnnuXT3qg==
+svelte-preprocess@6.0.6:
+  version "6.0.6"
+  resolved "https://registry.yarnpkg.com/svelte-preprocess/-/svelte-preprocess-6.0.6.tgz#78a2faaef4541b04113fa7b9dfb1ceff2b13e5de"
+  integrity sha512-LPHkzQFTATAgUG954hJmNYrfG1Yt6jV8pR4QAx1fCK2ATZKbedopInM4htHw/Aow+x37spXSAKSKRWubVBGvtQ==
 
 svelte@5.60.2:
   version "5.60.2"
