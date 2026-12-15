@@ -668,10 +668,10 @@
   resolved "https://registry.yarnpkg.com/@sveltejs/acorn-typescript/-/acorn-typescript-1.0.13.tgz#8c7c3cc7014e212f2e8fccee0159dbecfe602405"
   integrity sha512-wgKggnhZVL9Bfx1OaKKTrYY9BFRk6C8UAkQNUcIv1+llzYrIqy+RZm5HPKzn0NpEBvTVhTqB4kQyllZywsRBRQ==
 
-"@sveltejs/load-config@^0.2.3":
-  version "0.2.3"
-  resolved "https://registry.yarnpkg.com/@sveltejs/load-config/-/load-config-0.2.3.tgz#5f54c7153d287a1b5f2e0a69fb7f10e91ba95d81"
-  integrity sha512-VT3qmUb8pRV2QrZjd8iAmtg8lf4W0TIjZbvXtz5MKei/q96teWZgGJyyidJzOjzZzvdq616eSRVeMYIQChUTAQ==
+"@sveltejs/load-config@^0.2.4":
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/@sveltejs/load-config/-/load-config-0.2.4.tgz#9f94d5ea5464df7c070d35343c988d703c39db6b"
+  integrity sha512-7DhNT+Yc8xTaWsMpTRokkpr1WBuI/LGK2EI+s5m2f/5YkfP2IhRP6e6fzf3Q5CeuwFmBD64rNWxPPVdtCpcybQ==
 
 "@sveltejs/vite-plugin-svelte-inspector@^5.0.0":
   version "5.0.2"
@@ -2422,13 +2422,13 @@ supports-preserve-symlinks-flag@^1.0.0:
   resolved "https://registry.yarnpkg.com/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz#6eda4bd344a3c94aea376d4cc31bc77311039e09"
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
-svelte-check@^4.7.9:
-  version "4.7.9"
-  resolved "https://registry.yarnpkg.com/svelte-check/-/svelte-check-4.7.9.tgz#89873c3012a176742a137f9e7dffaa0655150fa5"
-  integrity sha512-hr1mKIZOdY9JSBt1KC7GoWMJbZr6x95wzdFxMOObACSf+Z8tBEr6dp+xpPuAQm3/YwTXQULUVMKDyyWqR7aPBw==
+svelte-check@^4.8.0:
+  version "4.8.0"
+  resolved "https://registry.yarnpkg.com/svelte-check/-/svelte-check-4.8.0.tgz#291f9f944fda186cd66ef44a6cc8e09ba772752e"
+  integrity sha512-ODLTE5asl7FuWP3C6pKnsYCaf+oGia/aMTVTFFH4prVHU+CKjKTNekdailb4ct8GWjMJJmacVEmyp7G59NaHdg==
   dependencies:
     "@jridgewell/trace-mapping" "^0.3.25"
-    "@sveltejs/load-config" "^0.2.3"
+    "@sveltejs/load-config" "^0.2.4"
     chokidar "^4.0.1"
     fdir "^6.2.0"
     picocolors "^1.0.0"
