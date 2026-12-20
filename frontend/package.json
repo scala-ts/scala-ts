@@ -35,7 +35,7 @@
     "mocha": "12.0.3",
     "prettier": "3.10.3",
     "prettier-plugin-svelte": "4.2.0",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "sass": "1.109.0",
     "sirv-cli": "3.0.1",
     "svelte": "^5.61.1",
