@@ -2738,10 +2738,10 @@ svelte-preprocess@6.0.6:
   resolved "https://registry.yarnpkg.com/svelte-preprocess/-/svelte-preprocess-6.0.6.tgz#78a2faaef4541b04113fa7b9dfb1ceff2b13e5de"
   integrity sha512-LPHkzQFTATAgUG954hJmNYrfG1Yt6jV8pR4QAx1fCK2ATZKbedopInM4htHw/Aow+x37spXSAKSKRWubVBGvtQ==
 
-svelte@5.61.0:
-  version "5.61.0"
-  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.61.0.tgz#23739a20dfa9ca0ae9ad0ef3145c502284a03cf1"
-  integrity sha512-XRrFBqxmxrG3E/XYjxjq0fplc+fjIS//mR6+3jJqybxWoClOMQ+zmByv/j1nY5oLwLfTvZCzBjbMCDLq5wdNUA==
+svelte@5.61.1:
+  version "5.61.1"
+  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.61.1.tgz#800643f38491584ab749db5c14102342f96c9608"
+  integrity sha512-2YU/U7NOZETqZwyug2CM/tGF361yMEq6XwRvs1pArKGUixpLTbPKUN8oFuDi26Vtzj0QDuullT3NEAuRW4j0FQ==
   dependencies:
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.6.0"
