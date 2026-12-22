@@ -1068,11 +1068,6 @@ clone@^1.0.2:
   resolved "https://registry.yarnpkg.com/clone/-/clone-1.0.4.tgz#da309cc263df15994c688ca902179ca3c7cd7c7e"
   integrity sha512-JQHZ2QMW6l3aH/j6xCqQThY/9OH4D/9ls34cgkUBiEeocRTU04tHfKPBsUK1PqZCUQM7GiA0IIXJSuXHI64Kbg==
 
-clsx@^2.1.1:
-  version "2.1.1"
-  resolved "https://registry.yarnpkg.com/clsx/-/clsx-2.1.1.tgz#eed397c9fd8bd882bfb18deab7102049a2f32999"
-  integrity sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==
-
 color-convert@^2.0.1:
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/color-convert/-/color-convert-2.0.1.tgz#72d3a68d598c9bdb3af2ad1e84f21d896abd4de3"
@@ -2435,10 +2430,10 @@ svelte-preprocess@6.0.6:
   resolved "https://registry.yarnpkg.com/svelte-preprocess/-/svelte-preprocess-6.0.6.tgz#78a2faaef4541b04113fa7b9dfb1ceff2b13e5de"
   integrity sha512-LPHkzQFTATAgUG954hJmNYrfG1Yt6jV8pR4QAx1fCK2ATZKbedopInM4htHw/Aow+x37spXSAKSKRWubVBGvtQ==
 
-svelte@^5.61.1:
-  version "5.61.1"
-  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.61.1.tgz#800643f38491584ab749db5c14102342f96c9608"
-  integrity sha512-2YU/U7NOZETqZwyug2CM/tGF361yMEq6XwRvs1pArKGUixpLTbPKUN8oFuDi26Vtzj0QDuullT3NEAuRW4j0FQ==
+svelte@^5.62.0:
+  version "5.62.0"
+  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.62.0.tgz#c5732da4c4d978ae6da2edc1575488989535b928"
+  integrity sha512-L1nb+G4M1A5+1K6SPoCyTlW7wXLnt8TtwZQ9s2bUFetWw1ydMzMFpjeQNuGPetUfkV54c4z9IBw1Yf/2ZrvIzA==
   dependencies:
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.6.0"
@@ -2447,7 +2442,6 @@ svelte@^5.61.1:
     acorn "^8.18.0"
     aria-query "5.3.1"
     axobject-query "^4.1.0"
-    clsx "^2.1.1"
     devalue "^6.0.4"
     esm-env "^1.2.1"
     esrap "^2.4.2"
