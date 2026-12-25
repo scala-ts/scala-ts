@@ -2413,10 +2413,10 @@ supports-preserve-symlinks-flag@^1.0.0:
   resolved "https://registry.yarnpkg.com/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz#6eda4bd344a3c94aea376d4cc31bc77311039e09"
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
-svelte-check@^4.8.1:
-  version "4.8.1"
-  resolved "https://registry.yarnpkg.com/svelte-check/-/svelte-check-4.8.1.tgz#4bb27ec507a2fdeff322781a6dedfd1806781801"
-  integrity sha512-+EYF9/vsTxIbJypB+1mFz1BU7hCPWphsk+Nl9Ox/x98I6lHvwIdeK6D0mNCUXl2U42BKIpycqvgLWVaMS7zOOg==
+svelte-check@^4.8.2:
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/svelte-check/-/svelte-check-4.8.2.tgz#b666d97690ad5c67c1c7ce74af08363f07052041"
+  integrity sha512-4r+Oc1KGMGNdlZxOADANFc53Mlqp0mMqo4JCpgAN512EQQ/5HeCZYJLKpFFOc+lBTkBWSJ/zTJ/PhdciMXM2ZQ==
   dependencies:
     "@jridgewell/trace-mapping" "^0.3.25"
     "@sveltejs/load-config" "^0.2.4"
