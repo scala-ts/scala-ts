@@ -44,7 +44,7 @@
     "@types/mocha": "10.0.10",
     "prettier": "3.10.3",
     "prettier-plugin-svelte": "4.2.0",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "rollup": "4.71.1",
     "rollup-plugin-copy": "3.5.0",
     "rollup-plugin-css-asset": "1.0.2",
