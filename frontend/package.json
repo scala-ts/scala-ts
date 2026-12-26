@@ -57,7 +57,7 @@
     "svelte-check": "4.8.2",
     "svelte-preprocess": "6.0.6",
     "ts-node": "10.9.2",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "husky": {
     "hooks": {
