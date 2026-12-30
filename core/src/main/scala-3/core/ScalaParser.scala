@@ -75,7 +75,7 @@ final class ScalaParser(
 
       val pos = sym.sourcePos
       val notDefined: Boolean = (pos != NoSourcePosition &&
-        !compiled.contains(sym.source.file.canonicalPath))
+        !compiled.contains(sym.source.file.path))
 
       if (notDefined) {
         logger.info(s"Postpone parsing of ${scalaType.typeSymbol.fullName} (${pos.source}:${pos.line}:${pos.column}) is not yet compiled")

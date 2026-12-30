@@ -339,7 +339,7 @@ private class ScalaTSPhase(initer: ScalaTSPhase.Initer) extends PluginPhase {
 
     compiled.synchronized {
       // Include the current compilation unit as it's known
-      compiled += ctx.source.file.canonicalPath
+      compiled += ctx.source.file.path
     }
 
     val ex = Generator.generate(
