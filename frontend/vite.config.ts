@@ -2,8 +2,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 import { defineConfig, loadEnv } from "vite";
-import { svelte } from "@sveltejs/vite-plugin-svelte";
-import preprocess from "svelte-preprocess";
+import { svelte, vitePreprocess } from "@sveltejs/vite-plugin-svelte";
 
 import { errorDebugString } from "idonttrustlikethat";
 
@@ -29,18 +28,15 @@ export default defineConfig(({ mode }) => {
   const frontendPort = Number(env.FRONTEND_PORT || "5173");
 
   return {
-    plugins: [
-      svelte({
-        preprocess: [
-          preprocess({
-            scss: {
-              includePaths: ["./src/theme"],
-              prependData: '@use "util.scss" as *;',
-            },
-          }),
-        ],
-      }),
-    ],
+    plugins: [svelte({ preprocess: vitePreprocess() })],
+    css: {
+      preprocessorOptions: {
+        scss: {
+          loadPaths: [path.resolve(rootDir, "src/theme")],
+          additionalData: '@use "util.scss" as *;',
+        },
+      },
+    },
     resolve: {
       alias: [
         {
