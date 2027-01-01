@@ -1,5 +1,6 @@
 import path from "path";
 import { fileURLToPath } from "url";
+import { createRequire } from "module";
 import childProcess from "child_process";
 
 import type { RollupOptions } from "rollup";
@@ -18,8 +19,6 @@ import html from "@rollup/plugin-html";
 // @ts-ignore
 import livereload from "rollup-plugin-livereload";
 
-import preprocess from "svelte-preprocess";
-
 import { config } from "dotenv";
 import { envValidator } from "./envValidator";
 import { errorDebugString } from "idonttrustlikethat";
@@ -27,6 +26,7 @@ import { indexTemplate } from "./indexTemplate";
 
 const __filename = fileURLToPath(import.meta.url);
 const buildDirectory = path.dirname(__filename);
+const { preprocess } = createRequire(import.meta.url)("../svelte.config.js");
 
 const production = !process.env.ROLLUP_WATCH;
 
@@ -100,14 +100,7 @@ const options: RollupOptions = {
 
     svelte({
       exclude: "node_modules/**/*",
-      preprocess: [
-        preprocess({
-          scss: {
-            includePaths: ["./src/theme"],
-            prependData: '@import "util.scss";',
-          },
-        }),
-      ],
+      preprocess,
       compilerOptions: {
         // This is a better default.
         // You can disable it on a per component basis when it makes sense.
